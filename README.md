@@ -1,73 +1,50 @@
-# Welcome to your Lovable project
+# ⚠️ Hazard Avert AI
 
-## Project info
+Hazard Avert AI is an intelligent IoT and AI-based system designed to detect invisible household hazards such as gas leaks, temperature anomalies, and environmental risks. The system combines real-time sensor data, cloud integration, and AI-driven analysis to enhance safety and enable proactive risk prevention.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+## 🚀 Features
 
-## How can I edit this code?
+- 🔍 Detection of invisible hazards (gas leaks, temperature, environmental risks)  
+- 📡 Real-time monitoring using IoT sensors  
+- ☁️ Cloud-based data storage and analytics  
+- 🚨 Instant alert and notification system  
+- 📊 Interactive dashboard with live updates  
+- 🎥 Motion detection and surveillance using ESP32-CAM  
+- 🎙️ Voice assistant integration for user interaction  
 
-There are several ways of editing your application.
+## 🛠️ Tech Stack
 
-**Use Lovable**
+- **Embedded Systems:** Arduino (C++), ESP32  
+- **Frontend:** React, JavaScript, TypeScript  
+- **Backend & Database:** PostgreSQL (Supabase)  
+- **Hardware:** MQ Sensors, DHT22, LDR, MAX4466, ESP32-CAM
+  
+## 💡 How It Works
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+1. IoT sensors continuously monitor environmental conditions  
+2. Data is processed via embedded systems (ESP32/Arduino)  
+3. Information is sent to the cloud for storage and analysis  
+4. AI-based logic detects potential risks and anomalies  
+5. Alerts are triggered and displayed on the dashboard  
 
-Changes made via Lovable will be committed automatically to this repo.
+## 🎯 Use Cases
 
-**Use your preferred IDE**
+- Smart home safety monitoring  
+- Early detection of gas leaks and fire hazards  
+- Environmental condition tracking  
+- Safety systems for elderly and households  
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+## 🌐 Future Enhancements
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+- Advanced AI-based predictive analytics  
+- Mobile application integration  
+- Multi-location monitoring  
+- Enhanced voice assistant capabilities  
 
-Follow these steps:
+## 👩‍💻 Author
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+Developed by Biya B Clara
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+## ⭐ Support
 
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+If you find this project useful, consider giving it a ⭐ on GitHub!
